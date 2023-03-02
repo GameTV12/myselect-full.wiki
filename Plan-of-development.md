@@ -6,6 +6,7 @@ Plan of development:
    * b) Creation of post - back
 3. * a) Microservices testing
    * b) Microfrontends testing
+   * c) AWS deploy (CI/CD)
 4. * a) Finish post: list of posts, full post, add variants, likes, dislikes, analytics (diagram), etc - front
    * b) Finish post: list of posts, full post, add variants, likes, dislikes, analytics (diagram), etc - back
 5. * a) User subscribes and user analytics of comments/likes/roles - front
@@ -16,9 +17,8 @@ Plan of development:
    * b) Create easy protection
 8. * a) Testing (unit, etc) for backend
    * b) Testing (unit, etc) for frontend
-9. * AWS deploy
-10. * a) Messages between users (front)
-    * b) Messages between users (back)
-11. * Multiple languages
-12. * a) Notification system
+9. * a) Messages between users (front)
+   * b) Messages between users (back)
+10. * Multiple languages
+11. * a) Notification system
     * b) Recommendation system (some easy system)
