@@ -3,4 +3,5 @@ Create in Vue3:
 * A modal window for Sign In with Google and Facebook buttons
 * A page for editing a profile
 * A page for list of your subscribers
-
+* A modal window for moderator request
+* A list of moderator requests
