@@ -5,3 +5,4 @@ Create in React:
 * A page for list of your subscribers
 * A modal window for moderator request
 * A list of moderator requests
+* A page with info about user (with subscribers chart: subscriber/date and main info)
